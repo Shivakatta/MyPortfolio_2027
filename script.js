@@ -1,13 +1,3 @@
-const ambientVideo = document.createElement('video');
-ambientVideo.className = 'ambient-video';
-ambientVideo.src = 'assets/portfolio-preview.mp4';
-ambientVideo.autoplay = true;
-ambientVideo.muted = true;
-ambientVideo.loop = true;
-ambientVideo.playsInline = true;
-ambientVideo.setAttribute('aria-hidden', 'true');
-document.body.prepend(ambientVideo);
-
 const btn = document.querySelector('.menu-btn');
 const menu = document.querySelector('nav ul');
 if (btn) {
