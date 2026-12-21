@@ -129,7 +129,7 @@ footer { text-align: center; padding: 30px; color: var(--muted); border-top: 1px
 .capability p { max-width: 440px; color: var(--muted); font-size: 0.82rem; }
 .about-layout { display: grid; grid-template-columns: 34% 66%; min-height: 560px; border-top: 1px solid var(--border); }
 .about-portrait { display: flex; align-items: flex-end; padding: 54px 30px 30px 0; border-right: 1px solid var(--border); }
-.about-portrait img { width: 100%; max-height: 480px; object-fit: cover; object-position: 50% 25%; border-radius: 50%; filter: grayscale(100%) contrast(1.05); }
+.about-portrait video { display: block; width: 100%; max-height: 480px; aspect-ratio: 1; object-fit: cover; border-radius: 50%; filter: saturate(0.72) contrast(1.02) brightness(0.92); }
 .about-story { padding: 70px 0 50px 60px; }
 .about-story .page-kicker { margin-bottom: 18px; }
 .about-story h2 { max-width: 680px; margin-bottom: 28px; font-family: Georgia, serif; font-size: clamp(2.5rem, 4.5vw, 4.2rem); line-height: 1.02; }
