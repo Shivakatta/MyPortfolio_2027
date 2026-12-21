@@ -99,6 +99,10 @@ footer { text-align: center; padding: 30px; color: var(--muted); border-top: 1px
 .vision-panel { position: absolute; left: 12%; top: 72%; width: 42%; height: 178px; border: 1px solid var(--border); background: radial-gradient(circle at 72% 34%, rgba(85,183,188,0.24), transparent 10%), linear-gradient(135deg, #11151a, #17191b); }
 .vision-panel span { position: absolute; top: 18px; left: 18px; color: var(--muted); font-family: 'Courier New', monospace; font-size: 0.7rem; text-transform: uppercase; }
 .vision-panel strong { position: absolute; left: 18px; bottom: 18px; font-family: Georgia, serif; font-size: 1.8rem; line-height: 1.05; }
+.video-panel { background: #101316; }
+.video-panel video { width: 100%; height: 100%; display: block; object-fit: cover; filter: saturate(0.72) contrast(0.92) brightness(0.78); opacity: 0.82; }
+.video-panel::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(9,10,11,0.12), rgba(9,10,11,0.62)); pointer-events: none; }
+.video-panel span { z-index: 2; }
 .portrait-panel { position: absolute; right: 0; bottom: 70px; width: 49%; height: 220px; border: 1px solid var(--border); background: #17191b; overflow: hidden; }
 .portrait-panel img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 28%; filter: grayscale(100%) contrast(1.08); }
 .portrait-copy { position: absolute; right: 0; bottom: 0; width: 100%; padding: 48px 16px 16px; display: flex; flex-direction: column; background: linear-gradient(180deg, transparent, rgba(9,10,11,0.94)); text-align: right; }
